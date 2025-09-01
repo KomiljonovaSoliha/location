@@ -1,0 +1,293 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+header{
+    height: 105px;
+    padding-top: 28px;
+}
+.headermenu{
+    display: flex;
+    gap: 33px;
+}
+.headermenu li{
+    list-style: none;
+}
+.headermenu a{
+    text-decoration: none;
+    color: white;
+}
+
+.headercontainer{
+    max-width: 900px;
+    width: 100%;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 246px;
+
+}
+.logolar{
+    display: flex;
+    gap: 25px;
+}
+.project{
+    background-image:url("1.png") ;
+    height: 875px;
+}
+.left{
+    width: 679px;
+height: 454px;
+display: flex;
+flex-direction: column;
+gap: 48px;
+color:white;
+margin-left: 320px;
+margin-top: 80px;
+
+}
+.left h2{
+    font-family: 'Open Sans';
+font-weight: 700;
+font-style: Bold;
+font-size: 96px;
+line-height: 123%;
+letter-spacing: 2%;
+
+}
+.left p{
+    font-family: 'Open Sans';
+font-weight: 600;
+font-style: SemiBold;
+font-size: 18px;
+line-height: 160%;
+letter-spacing: 1%;
+width: 600px;
+height: 87px;
+
+
+}
+.left button{
+    width: 180px;
+height: 52px;
+border-radius: 10px;
+color: white;
+background-color:#F57520;
+border: none;
+
+
+}
+
+.firstsectionContainer{
+    width: 1280px;
+height: 964px;
+display: flex;
+flex-wrap: wrap;
+gap: 35px;
+margin: 0 auto;
+
+}
+.card1{
+    width: 400px;
+height: 462px;
+border-radius: 10px;
+display: flex;
+flex-direction: column;
+background-color:black;
+color: white;
+margin: 0 auto;
+
+
+}
+.card1 h1{
+    font-family: Open Sans;
+    font-weight: 800;
+    font-style: 'ExtraBold';
+    font-size: 16px;
+    line-height: 160%;
+    letter-spacing: 0%;
+    margin-top: 24px;
+    margin-bottom: 55px;
+    margin-left: 27px;
+    
+
+}
+.card1 p{
+    font-family: Open Sans;
+font-weight: 400;
+font-style: 'Regular';
+font-size: 18px;
+line-height: 160%;
+letter-spacing: 1%;
+margin-left: 27px;
+
+}
+.card1:hover{
+    background-color: #F57520;
+    color: black;
+}
+.eyj1{
+    text-align: center;
+    margin-bottom: 170px;
+
+    font-family: Open Sans;
+font-weight: 800;
+font-style: 'ExtraBold';
+font-size: 64px;
+line-height: 123%;
+letter-spacing: 5%;
+text-align: center;
+
+}
+.firstsection{
+    background-color: #777777;
+    padding-top: 60px;
+    padding-bottom: 109px;
+}
+.secondsection{
+    background-color: #F57520;
+    width: 1,920px;
+height: 636px;
+position: relative;
+display: flex;
+
+
+}
+form input{
+    width: 302px;
+height: 46px;
+border-radius: 10px;
+
+
+}
+form{
+    width: 610px;
+height: 354px;
+display: flex;
+flex-wrap: wrap;
+left: -300px;
+top: -500px;
+gap: 0px;
+
+}
+.xabar{
+    width: 608px;
+    height: 154px;
+    border-radius: 10px;
+    
+    
+}
+.savol{
+    width: 608px;
+height: 52px;
+border-radius: 10px;
+text-align: center;
+color: #F57520;
+
+}
+
+form .placeholder{
+    color: #B3B3B3;
+}
+.secondsectionleft h1{
+    color: white;
+    width: 620px;
+height: 98px;
+font-family: Open Sans;
+font-weight: 800;
+font-style: 'ExtraBold';
+font-size: 40px;
+line-height: 123%;
+letter-spacing: 5%;
+
+margin-bottom: 92px;
+
+
+
+}
+
+.rightman img form{
+    position: absolute;
+    border: 2px solid red;
+    
+
+
+
+}
+
+.secondsectionleft{
+    position: relative;
+
+}
+.secondsectionleft img{
+    position: absolute;
+    left: 430px;
+
+}
+ form{
+    position: absolute;
+    top: 200px;
+    left: 80px;
+}
+.secondsectionleft h1{
+    position: absolute;
+    left: 80px;
+}
+footer{
+    width: 1,920px;
+height: 370px;
+background-color: black;
+color: white;
+padding-top: 100px;
+
+}
+.footercontainer{
+    width: 100%;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    gap: 356px;
+}
+.footeright{
+    display: flex;
+    gap: 147px;
+
+}
+.df{
+    display: flex;
+    align-items:center ;
+    gap: 26px;
+
+}
+
+.logo{
+    margin-left: 200px;
+}
+.text h1{
+    font-family: Open Sans;
+font-weight: 700;
+font-style: Bold;
+font-size: 24px;
+line-height: 160%;
+width: 163px;
+height: 38px;
+
+letter-spacing: 1%;
+
+}
+.text p{
+    font-family: Open Sans;
+font-weight: 400;
+font-style: Regular;
+font-size: 16px;
+line-height: 160%;
+letter-spacing: 0%;
+
+}
+.text{
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+}
